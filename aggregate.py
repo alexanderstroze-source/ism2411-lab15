@@ -90,12 +90,12 @@ summary["average_order_value"] = summary.total_revenue / summary.order_count
 print(summary.round(2).to_string())
 # South has the most orders (1,457). North has the highest average value ($423.03).
 
-# Self-assessment 1. The sorted bars make the regional and category leaders easy
-# to spot. The monthly average line gives December a benchmark. The mean and
-# median markers explain why a typical order is smaller than the average.
+# Self-assessment 1. The ranked bars allow identification of the regional and category leaders easily.
+# to spot. The December figure has a line drawn as an average for the month. The mean and
+#The reason a typical order is smaller than the average is explained by the median markers.
 # Self-assessment 2. South earned $575,322.98, 29.0% above the four-region average.
 # December earned $198,798.23, 31.2% above the $151,510.77 monthly average.
 # Across 4,674 orders, the median was about $143 and the mean was $388.99.
-# Self-assessment 3. The tricky choice was how to treat the 108 missing regions.
-# Those orders belong in the overall totals, but including "Unassigned" as a
-# fifth region would distort the benchmark for comparing actual regions.
+# Self-assessment 3. Deciding what to do with the 108 missing areas was a tricky choice.
+# category in the overall totals is the same as putting "Unassigned" in the
+#This would create a false norm for measuring against actual regions, which is the fifth region.
